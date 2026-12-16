@@ -3,8 +3,8 @@
   "start": "2025-12-14",
   "end": "2026-12-16"
  },
- "total": 1468,
- "current_streak": 1,
+ "total": 1475,
+ "current_streak": 2,
  "longest_streak": 42,
  "best_day": {
   "date": "2026-10-16",
@@ -1848,8 +1848,8 @@
   },
   {
    "date": "2026-12-16",
-   "count": 0,
-   "level": 0
+   "count": 7,
+   "level": 2
   }
  ]
 }
