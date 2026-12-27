@@ -1,51 +1,16 @@
 {
  "range": {
-  "start": "2025-12-21",
-  "end": "2026-12-26"
+  "start": "2025-12-28",
+  "end": "2026-12-27"
  },
- "total": 1473,
- "current_streak": 11,
+ "total": 1456,
+ "current_streak": 12,
  "longest_streak": 42,
  "best_day": {
   "date": "2026-10-16",
   "count": 26
  },
  "days": [
-  {
-   "date": "2025-12-21",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-12-22",
-   "count": 2,
-   "level": 1
-  },
-  {
-   "date": "2025-12-23",
-   "count": 6,
-   "level": 2
-  },
-  {
-   "date": "2025-12-24",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-12-25",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-12-26",
-   "count": 6,
-   "level": 2
-  },
-  {
-   "date": "2025-12-27",
-   "count": 4,
-   "level": 1
-  },
   {
    "date": "2025-12-28",
    "count": 14,
@@ -1863,6 +1828,11 @@
   },
   {
    "date": "2026-12-26",
+   "count": 1,
+   "level": 1
+  },
+  {
+   "date": "2026-12-27",
    "count": 0,
    "level": 0
   }
