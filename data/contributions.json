@@ -1,9 +1,9 @@
 {
  "range": {
   "start": "2025-12-28",
-  "end": "2026-12-31"
+  "end": "2027-01-01"
  },
- "total": 1483,
+ "total": 1484,
  "current_streak": 17,
  "longest_streak": 42,
  "best_day": {
@@ -1853,8 +1853,13 @@
   },
   {
    "date": "2026-12-31",
-   "count": 7,
+   "count": 8,
    "level": 2
+  },
+  {
+   "date": "2027-01-01",
+   "count": 0,
+   "level": 0
   }
  ]
 }
